@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>I Knew It!</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="hearts-container" id="heartsContainer"></div>
+    
+    <div class="content">
+        <h1 class="main-title">Je Savais Que T'allais Accepter !!</h1>
+        
+        <div class="big-heart">
+            <svg viewBox="0 0 120 110" xmlns="http://www.w3.org/2000/svg">
+                <defs>
+                    <linearGradient id="heartGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" style="stop-color:#ff6b9d;stop-opacity:1" />
+                        <stop offset="50%" style="stop-color:#ff5a8f;stop-opacity:1" />
+                        <stop offset="100%" style="stop-color:#ff3d7f;stop-opacity:1" />
+                    </linearGradient>
+                    <linearGradient id="heartShine" x1="0%" y1="0%" x2="50%" y2="50%">
+                        <stop offset="0%" style="stop-color:#ffffff;stop-opacity:0.4" />
+                        <stop offset="100%" style="stop-color:#ffffff;stop-opacity:0" />
+                    </linearGradient>
+                    <filter id="heartShadow">
+                        <feGaussianBlur in="SourceAlpha" stdDeviation="3"/>
+                        <feOffset dx="0" dy="4" result="offsetblur"/>
+                        <feComponentTransfer>
+                            <feFuncA type="linear" slope="0.3"/>
+                        </feComponentTransfer>
+                        <feMerge>
+                            <feMergeNode/>
+                            <feMergeNode in="SourceGraphic"/>
+                        </feMerge>
+                    </filter>
+                </defs>
+                <path d="M60,95 C60,95 15,65 15,38 C15,25 22,15 33,15 C42,15 50,22 60,35 C70,22 78,15 87,15 C98,15 105,25 105,38 C105,65 60,95 60,95 Z" 
+                      fill="url(#heartGradient)" 
+                      filter="url(#heartShadow)"/>
+                <path d="M60,95 C60,95 15,65 15,38 C15,25 22,15 33,15 C42,15 50,22 60,35 C70,22 78,15 87,15 C98,15 105,25 105,38 C105,65 60,95 60,95 Z" 
+                      fill="url(#heartShine)" 
+                      opacity="0.6"/>
+                <ellipse cx="35" cy="28" rx="8" ry="10" fill="white" opacity="0.3"/>
+            </svg>
+        </div>
+        
+        <p class="subtitle">Sois Prete Pour Samedi BB...</p>
+        
+        <div class="buttons-nav">
+            <button class="btn btn-next" id="nextBtn">Voir Le Plan ✨</button>
+            <button class="btn btn-back" id="backBtn">← Retour</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
